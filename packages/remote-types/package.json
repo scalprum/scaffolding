@@ -43,7 +43,7 @@
   },
   "devDependencies": {
     "@rspack/core": "2.0.8",
-    "vitest": "^4.1.11",
+    "vitest": "^4.1.12",
     "webpack": "^5.94.0"
   }
 }
